@@ -1,0 +1,16 @@
+{
+  "cards": [
+    { "id": 1, "name": "Warrior", "cost": 1, "power": 2, "ability": { "type": "GainPoints", "value": 1 } },
+    { "id": 2, "name": "Knight", "cost": 2, "power": 3, "ability": { "type": "GainPoints", "value": 2 } },
+    { "id": 3, "name": "Thief", "cost": 3, "power": 2, "ability": { "type": "StealPoints", "value": 2 } },
+    { "id": 4, "name": "Mage", "cost": 4, "power": 4, "ability": { "type": "DoublePower", "value": 0 } },
+    { "id": 5, "name": "Guard", "cost": 2, "power": 2, "ability": { "type": "GainPoints", "value": 1 } },
+    { "id": 6, "name": "Archer", "cost": 3, "power": 3, "ability": { "type": "GainPoints", "value": 1 } },
+    { "id": 7, "name": "Assassin", "cost": 4, "power": 5, "ability": { "type": "StealPoints", "value": 2 } },
+    { "id": 8, "name": "Paladin", "cost": 5, "power": 6, "ability": { "type": "GainPoints", "value": 3 } },
+    { "id": 9, "name": "Berserker", "cost": 6, "power": 7, "ability": { "type": "DoublePower", "value": 0 } },
+    { "id": 10, "name": "Cleric", "cost": 2, "power": 1, "ability": { "type": "GainPoints", "value": 3 } },
+    { "id": 11, "name": "Rogue", "cost": 3, "power": 2, "ability": { "type": "StealPoints", "value": 1 } },
+    { "id": 12, "name": "Dragon", "cost": 6, "power": 8, "ability": { "type": "GainPoints", "value": 4 } }
+  ]
+}
